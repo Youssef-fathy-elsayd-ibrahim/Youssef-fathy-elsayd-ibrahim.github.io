@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101714">
+    <meta name="description" content="Youssef Fathy is an early-career data analyst building practical Python, SQL, ETL, and business intelligence projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Youssef Fathy | Data Analytics & BI">
+    <meta property="og:description" content="Practical data workflows, clear analysis, and selected engineering projects.">
+    <title>Youssef Fathy | Data Analytics &amp; BI</title>
+    <link rel="icon" href="./assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/styles.css">
+    <script src="./js/content.js" defer></script>
+    <script src="./js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="brand">
+          <button class="brand-photo-button" type="button" aria-label="View a larger portrait of Youssef Fathy" aria-haspopup="dialog">
+            <img class="brand-photo" src="./assets/images/youssef-fathy.jpg" alt="">
+          </button>
+          <a class="brand-name" href="#home">Youssef Fathy</a>
+        </div>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="nav.openMenu">
+          <span class="menu-toggle-lines" aria-hidden="true"></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" data-i18n-aria="nav.label">
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#education" data-i18n="nav.education">Education</a>
+          <a href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="language-toggle" id="language-toggle" type="button" data-i18n-aria="language.aria">
+            <span class="language-symbol" aria-hidden="true">文</span>
+            <span data-i18n="language.switch">العربية</span>
+          </button>
+          <button class="language-toggle theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+            <span class="theme-symbol" aria-hidden="true">☼</span>
+            <span data-theme-label>Light</span>
+          </button>
+          <button class="button button-small button-outline print-button" type="button" data-print data-i18n="nav.cv">Print CV</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="hero.eyebrow">Computer Science graduate · Cairo, Egypt</span></p>
+          <h1 id="hero-title" data-i18n="hero.name">Youssef Fathy ElSayed Ibrahim</h1>
+          <p class="hero-role" data-i18n="hero.role">Early-career data analyst building practical data workflows.</p>
+          <p class="hero-summary" data-i18n="hero.summary">I work with Python, SQL, and BI tools to shape data into clear, useful analysis — while building a stronger foundation in data engineering.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects"><span data-i18n="hero.projectsCta">Explore selected work</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="button button-quiet" href="#contact" data-i18n="hero.contactCta">Get in touch</a>
+          </div>
+          <div class="social-links" data-i18n-aria="social.label">
+            <a href="https://github.com/Youssef-fathy-elsayd-ibrahim" target="_blank" rel="noopener noreferrer" data-i18n-aria="social.github">GitHub <span aria-hidden="true">↗</span></a>
+            <span class="social-divider" aria-hidden="true"></span>
+            <a href="https://www.linkedin.com/in/youssef-fathy-278247202/" target="_blank" rel="noopener noreferrer" data-i18n-aria="social.linkedin">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="visual-caption">
+            <span class="visual-index">01</span>
+            <span data-i18n="hero.visualCaption">A data workflow, end to end</span>
+          </div>
+          <div class="pipeline-card" role="img" data-i18n-aria="hero.pipelineAlt">
+            <div class="pipeline-topline">
+              <span class="pipeline-label" data-i18n="hero.pipelineLabel">WEATHER ETL · PROJECT FLOW</span>
+              <span class="pipeline-status"><span aria-hidden="true"></span><span data-i18n="hero.projectBuild">Project build</span></span>
+            </div>
+            <div class="pipeline-flow" aria-hidden="true">
+              <div class="flow-node flow-source">
+                <span class="flow-node-icon">↗</span>
+                <span class="flow-node-title">Open-Meteo</span>
+                <span class="flow-node-subtitle" data-i18n="hero.flowSource">Hourly source</span>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <div class="flow-node flow-python">
+                <span class="flow-node-icon">{ }</span>
+                <span class="flow-node-title">Python</span>
+                <span class="flow-node-subtitle">Pandas · ETL</span>
+              </div>
+              <div class="flow-connector" aria-hidden="true"><span></span></div>
+              <div class="flow-node flow-database">
+                <span class="flow-node-icon">▤</span>
+                <span class="flow-node-title">PostgreSQL</span>
+                <span class="flow-node-subtitle" data-i18n="hero.flowDatabase">Structured data</span>
+              </div>
+            </div>
+            <div class="pipeline-output">
+              <span class="output-mark" aria-hidden="true">↳</span>
+              <span data-i18n="hero.flowOutput">Streamlit &amp; Power BI reporting</span>
+              <span class="output-rule" aria-hidden="true"></span>
+            </div>
+            <div class="visual-footer">
+              <span data-i18n="hero.visualFooter">Source code and project details</span>
+              <a href="https://github.com/Youssef-fathy-elsayd-ibrahim/Weather_ETL_project" target="_blank" rel="noopener noreferrer" data-i18n-aria="hero.sourceLink">Open repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-strip" data-i18n-aria="focus.aria">
+        <div class="section-shell signal-inner">
+          <p data-i18n="focus.label">CURRENT FOCUS</p>
+          <div class="focus-items">
+            <span data-i18n="focus.analytics">Data analytics</span>
+            <span data-i18n="focus.engineering">Data engineering foundations</span>
+            <span data-i18n="focus.science">Data science · long-term interest</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section section-shell about-section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="about.kicker">01 / ABOUT</p>
+          <h2 id="about-title" data-i18n="about.title">Curious about the full path from data to understanding.</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-copy">
+            <p data-i18n="about.paragraphOne">I’m a Computer Science graduate from Nahda University, building a career in data analytics and business intelligence. I enjoy taking a dataset from its source through careful preparation and into a clear, useful view.</p>
+            <p data-i18n="about.paragraphTwo">My project work gives me a practical way to learn Python, SQL, databases, and reporting. I’m interested in data engineering as a natural extension of reliable analysis, with data science as a longer-term direction.</p>
+          </div>
+          <aside class="about-note">
+            <span class="note-index" aria-hidden="true">↳</span>
+            <p data-i18n="about.note">Early-career, project-focused, and careful to distinguish implemented work from plans.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="content-section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-shell">
+          <div class="section-heading section-heading-row">
+            <div>
+              <p class="section-kicker" data-i18n="projects.kicker">02 / SELECTED WORK</p>
+              <h2 id="projects-title" data-i18n="projects.title">Projects that show how I work.</h2>
+            </div>
+            <p class="section-intro" data-i18n="projects.intro">A small selection of source-backed work. Each repository links to its implementation and current limitations.</p>
+          </div>
+          <div class="projects-grid" id="projects-grid"></div>
+          <p class="project-footnote" data-i18n="projects.note">No hosted demos have been verified; project links open the source repositories.</p>
+        </div>
+      </section>
+
+      <section class="content-section section-shell skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="section-kicker" data-i18n="skills.kicker">03 / SKILLS</p>
+            <h2 id="skills-title" data-i18n="skills.title">A practical foundation, still growing.</h2>
+          </div>
+          <p class="section-intro" data-i18n="skills.intro">Grouped by what I’ve used in project code. No percentage bars or implied expert ratings.</p>
+        </div>
+        <div class="skills-layout" id="skills-grid"></div>
+        <p class="skills-note"></p>
+      </section>
+
+      <section class="education-section" id="education" aria-labelledby="education-title">
+        <div class="section-shell education-inner">
+          <div class="section-heading">
+            <p class="section-kicker" data-i18n="education.kicker">04 / EDUCATION</p>
+            <h2 id="education-title" data-i18n="education.title">The academic foundation.</h2>
+          </div>
+          <article class="education-card">
+            <div class="education-mark" aria-hidden="true">NUB</div>
+            <div class="education-details">
+              <p class="education-degree" data-i18n="education.degree">B.Sc. in Computer Science</p>
+              <p class="education-school" data-i18n="education.school">Nahda University (NUB)</p>
+              <p class="education-meta"><span data-i18n="education.years">2020 — 2024</span><span class="education-separator" aria-hidden="true"></span><span data-i18n="education.gpa">GPA 3.32 / 4.0 · Very Good</span></p>
+            </div>
+            <p class="education-context" data-i18n="education.context">Project work and continued practice complement my degree.</p>
+          </article>
+          <p class="education-footnote" data-i18n="education.extra">Graduation project: Chat NUB (Excellence / A). Languages: Arabic (Native) · English (C1 Advanced; EF SET 65/100, June 2026).</p>
+        </div>
+      </section>
+
+      <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-main">
+          <p class="section-kicker" data-i18n="contact.kicker">05 / CONTACT</p>
+          <h2 id="contact-title" data-i18n="contact.title">Have a data problem worth understanding?</h2>
+          <p data-i18n="contact.body">I’m interested in early-career Data Analyst and BI opportunities, project feedback, and thoughtful collaboration.</p>
+          <a class="button button-primary" href="https://www.linkedin.com/in/youssef-fathy-278247202/" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.cta">Connect on LinkedIn</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-aside">
+          <p data-i18n="contact.directLabel">OTHER LINKS</p>
+          <a href="https://github.com/Youssef-fathy-elsayd-ibrahim" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/youssef-fathy-278247202/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span aria-hidden="true">↗</span></a>
+          <button class="print-link" type="button" data-print><span data-i18n="contact.printCv">Print or save CV</span><span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-inner">
+        <a class="footer-brand" href="#home">Youssef Fathy</a>
+        <p data-i18n="footer.descriptor">Early-career data analyst · Practical project work</p>
+        <div class="footer-links">
+          <a href="https://github.com/Youssef-fathy-elsayd-ibrahim" target="_blank" rel="noopener noreferrer" data-i18n="footer.github">GitHub</a>
+          <a href="https://www.linkedin.com/in/youssef-fathy-278247202/" target="_blank" rel="noopener noreferrer" data-i18n="footer.linkedin">LinkedIn</a>
+        </div>
+        <span class="copyright">© <span id="current-year"></span> Youssef Fathy</span>
+      </div>
+    </footer>
+
+    <dialog class="portrait-dialog" aria-label="Portrait of Youssef Fathy">
+      <button class="portrait-close" type="button" aria-label="Close enlarged portrait">×</button>
+      <img src="./assets/images/youssef-fathy.jpg" alt="Portrait of Youssef Fathy">
+    </dialog>
+
+    <section class="print-resume" id="resume" aria-label="Curriculum vitae"></section>
+  </body>
+</html>

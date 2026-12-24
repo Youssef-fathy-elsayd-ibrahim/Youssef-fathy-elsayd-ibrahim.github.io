@@ -60,7 +60,8 @@
         status: copy.projects.statusLocal,
         featured: true
       },
-      {
+      { key: "collector", repository: "https://github.com/Youssef-fathy-elsayd-ibrahim/Egyptian-E-commerce-Product-Intelligence-Collector", category: copy.projects.categoryData, status: copy.projects.statusLocal, featured: false },
+        {
         key: "orderTracker",
         repository: "https://github.com/Youssef-fathy-elsayd-ibrahim/order-tracker",
         category: copy.projects.categoryObservability,
@@ -177,7 +178,7 @@
     ));
     resumeLinks.append(document.createTextNode(" · "));
     resumeLinks.append(makeExternalLink(
-      "https://www.linkedin.com/in/youssef-fathy-278247202/",
+      "https://www.linkedin.com/in/youssef-fathy-elsayed-278247202/",
       "LinkedIn",
       "",
       "LinkedIn profile"

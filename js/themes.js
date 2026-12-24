@@ -1,0 +1,5 @@
+(()=>{const R=document.documentElement,o=document.querySelector('#theme-toggle'),w=document.createElement('div');w.className='sw';w.setAttribute('role','group');w.innerHTML='<i></i><button type="button" data-m="light"></button><button type="button" data-m="dark"></button>';o.after(w);
+const B=[...w.querySelectorAll('button')];let p=0;try{p=+localStorage.getItem('portfolio-palette')%5||0}catch(e){}
+const draw=()=>{const ar=R.lang==='ar';R.dataset.pal=p;B.forEach(b=>{const m=b.dataset.m,on=R.dataset.theme===m;b.textContent=(m==='light'?'☼ '+(ar?'فاتح':'Light'):'☾ '+(ar?'داكن':'Dark'))+(on?' '+(p+1)+'/5':'');b.setAttribute('aria-pressed',on);b.title=on?(ar?'اضغط لتغيير الألوان':'Press again for new colors'):''});try{localStorage.setItem('portfolio-palette',p)}catch(e){}};
+B.forEach(b=>b.onclick=()=>{if(R.dataset.theme!==b.dataset.m){o.click();p=0}else p=(p+1)%5;draw()});
+let t=R.dataset.theme;new MutationObserver(()=>{if(R.dataset.theme!==t){t=R.dataset.theme;p=0}draw()}).observe(R,{attributeFilter:['data-theme','lang']});draw()})()

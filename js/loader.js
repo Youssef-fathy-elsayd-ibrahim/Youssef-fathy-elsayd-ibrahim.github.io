@@ -1,0 +1,1 @@
+(()=>{const l=document.getElementById('ld'),go=()=>l.classList.add('done');l.onclick=go;setTimeout(go,matchMedia('(prefers-reduced-motion: reduce)').matches?300:2800)})()

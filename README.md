@@ -3,13 +3,15 @@ lineage:
   repository: Youssef-fathy-elsayd-ibrahim/Youssef-fathy-elsayd-ibrahim.github.io
   scope: Public portfolio website documentation
   sources: index.html, js/content.js, js/script.js, css/styles.css
-  last_reviewed: '2026-12-11'
-  review_status: 'Current repository layout documented; external evidence is linked per source'
+  last_reviewed: '2026-12-24'
+  review_status: 'Current repository structure, content modules, styles, effects, and static deployment state are documented'
 ---
 
 # Youssef Fathy — Portfolio
 
-A lightweight, bilingual static portfolio published from the repository root. The `portfolio-audit/` directory contains supporting audit reports and is separate from the main site files.
+A lightweight, bilingual personal portfolio for Youssef Fathy, published directly from the repository root. It is built with plain HTML, CSS, and JavaScript, without frameworks or a backend, and uses a dark-first editorial visual system with green and warm accents. The portfolio presents his profile, projects, skills, education, languages, contact options, and printable CV.
+
+The interface includes English/Arabic language switching with RTL support, persistent light/dark themes, responsive mobile navigation, a loading screen, animated sound controls, project and skill cards, a 3D-style flip effect, a portrait dialog, reduced-motion support, and a print-formatted CV. The audit reports are supporting project documentation and are excluded from Git tracking.
 
 ## Run locally
 
@@ -38,18 +40,30 @@ The site does not include an email address or external CV file. The EF SET score
 ```text
 Repository root/
 ├── index.html
+├── README.md
+├── .gitignore
+├── .nojekyll
 ├── css/
-│   └── styles.css
+│   ├── styles.css
+│   └── desktop.css
 ├── js/
 │   ├── content.js
-│   └── script.js
+│   ├── content-extra-1.js
+│   ├── content-extra-2.js
+│   ├── data-tools.js
+│   ├── desktop.js
+│   ├── flip-cards.js
+│   ├── loader.js
+│   ├── script.js
+│   ├── themes.js
+│   └── translate.js
 ├── assets/
 │   ├── images/
 │   │   └── youssef-fathy.jpg
 │   └── icons/
 │       └── favicon.svg
-├── portfolio-audit/
-└── README.md
+├── portfolio-audit/   # Ignored supporting audit reports
+└── instructions.md    # Ignored implementation guidance
 ```
 
 The theme control switches between dark and light palettes and remembers the selection in browser storage. The header portrait opens in a larger dialog, which can be dismissed with Escape, its close button, or the backdrop. The default theme remains the original dark theme.

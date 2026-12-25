@@ -1,5 +1,6 @@
 ---
 lineage:
+  note_to_me: you have always wanted to have or do something like this and now you did it.
   repository: Youssef-fathy-elsayd-ibrahim/Youssef-fathy-elsayd-ibrahim.github.io
   scope: Public portfolio website documentation
   sources: index.html, js/content.js, js/script.js, css/styles.css

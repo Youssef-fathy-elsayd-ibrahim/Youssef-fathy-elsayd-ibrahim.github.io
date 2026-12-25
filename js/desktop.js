@@ -48,7 +48,7 @@ addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()===
 function win(id){document.querySelectorAll('.win').forEach(w=>w.hidden=w.id!=='w-'+id);document.querySelectorAll('.ico').forEach(b=>b.classList.toggle('on',b.dataset.w===id));
 if(id==='about')document.querySelectorAll('[data-n]').forEach(e=>{let v=0;const n=+e.dataset.n,t=setInterval(()=>{e.textContent=v=Math.min(n,v+Math.ceil(n/30));if(v>=n)clearInterval(t)},30)});
 if(id==='about')fill()}
-let ac,stop,sfx=false;const ctx=()=>(ac=ac||new AudioContext(),ac.resume(),ac);
+let ac,stop,sfx=true;const ctx=()=>(ac=ac||new AudioContext(),ac.resume(),ac);
 function blip(){if(!sfx)return;const c=ctx(),o=c.createOscillator(),g=c.createGain();o.frequency.value=520;g.gain.setValueAtTime(.05,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+.09);o.connect(g).connect(c.destination);o.start();o.stop(c.currentTime+.1)}
 function loop(c,out,type,freq,color){const b=c.createBuffer(1,c.sampleRate*4,c.sampleRate),d=b.getChannelData(0);let v=0;for(let i=0;i<d.length;i++){const w=Math.random()*2-1;v=(v+.02*w)/1.02;d[i]=color==='brown'?v*3.5:w}const s=c.createBufferSource(),f=c.createBiquadFilter();s.buffer=b;s.loop=true;f.type=type;f.frequency.value=freq;s.connect(f).connect(out);s.start();return{s,f}}
 function lfo(c,rate,depth,param){const o=c.createOscillator(),g=c.createGain();o.frequency.value=rate;g.gain.value=depth;o.connect(g).connect(param);o.start();return o}

@@ -3,9 +3,9 @@ lineage:
   note_to_me: you have always wanted to have or do something like this and now you did it.
   repository: Youssef-fathy-elsayd-ibrahim/Youssef-fathy-elsayd-ibrahim.github.io
   scope: Public portfolio website documentation
-  sources: index.html, js/content.js, js/script.js, css/styles.css
-  last_reviewed: '2026-12-24'
-  review_status: 'Current repository structure, content modules, styles, effects, and static deployment state are documented'
+  sources: index.html, css/styles.css, css/desktop.css, js/*.js, assets/
+  last_reviewed: '2026-12-27'
+  review_status: 'Current repository structure, modular files, bilingual content, styling, effects, and static deployment state are documented'
 ---
 
 # Youssef Fathy — Portfolio
